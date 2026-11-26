@@ -139,7 +139,7 @@ function renderTimeline(m){
             <div class="tl-note">${escHtml(e.note)}</div>
           </div>
           <div class="tl-right">
-            <div class="tl-date">${ds}<br>${ts}</div>
+            <div class="tl-date">${ds} · ${ts}</div>
             <div class="tl-staff-dot" title="${e.staff||'JR'}">${e.staff||'JR'}</div>
             <div class="tl-actions">
               <button class="tl-action-btn" onclick="openEntryEdit('${e.id}')" title="Edit entry">

@@ -127,12 +127,12 @@ function renderMyMatters(){
       html+=`<div class="matter-row" onclick="openCaseFile(${m.id})">
         <div class="mr-type-bar" style="background:${t.color}"></div>
         <div class="mr-main">
-          <div class="mr-name">${m.surname||m.name}${m.flagged?' <span style="color:var(--amber);font-size:11px">&#9873;</span>':''}</div>
+          <div class="mr-name">${m.surname||m.name}${m.flagged?' <span class="mr-flag">&#9873;</span>':''}</div>
           <div class="mr-sub">
             <span class="mr-court">${m.court}</span>
             <span class="mr-sep">·</span>
             <span>${m.nextStep||m.stage}</span>
-            ${m.caseNum?`<span class="mr-sep">·</span><span style="font-family:DM Mono,monospace;font-size:10px;color:var(--text3)">${m.caseNum}</span>`:''}
+            ${m.caseNum?`<span class="mr-sep">·</span><span class="mr-casenum">${m.caseNum}</span>`:''}
           </div>
         </div>
         <div class="mr-right">
@@ -140,7 +140,7 @@ function renderMyMatters(){
           ${m.custody?'<span class="badge b-red">Custody</span>':''}
           <span class="badge b-grey">${sl}</span>
           ${ec>0?`<span class="mr-entries">${ec}</span>`:''}
-          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" style="color:var(--text3)"><path d="M6 4l4 4-4 4"/></svg>
+          <svg class="mr-chev" width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 4l4 4-4 4"/></svg>
         </div>
       </div>`;
     });

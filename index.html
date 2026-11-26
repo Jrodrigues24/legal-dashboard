@@ -39,12 +39,14 @@
       <span class="topbar-greeting" id="user-name"></span>
       <button class="topbar-out demo-only" onclick="resetToDefaults()" style="margin-right:4px;color:var(--text3);border-color:var(--border)">Reset demo</button>
       <button class="topbar-out" onclick="doLogout()">Sign out</button>
+      <button class="topbar-menu" aria-label="Menu" onclick="this.closest('.topbar').classList.toggle('menu-open')"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button>
     </div>
   </div>
   <div class="app-body">
 
     <!-- SIDEBAR -->
     <div class="sidebar">
+      <button class="sb-toggle" onclick="this.parentElement.classList.toggle('sb-open')">Calendar &amp; today</button>
       <div class="sb-sec">
         <div class="cal-hd">
           <div class="cal-lbl" id="cal-lbl"></div>
